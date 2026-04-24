@@ -12,6 +12,7 @@ Predict bike rental demand using Linear Regression
 Analyze feature relationships through visualization
 Segment rental behavior using K-Means Clustering
 Evaluate model performance using standard regression metrics
+
 📂 Dataset
 
 The dataset (day.csv) contains daily aggregated bike rental data with features such as:
@@ -27,12 +28,14 @@ temp, atemp – Temperature metrics
 hum – Humidity
 windspeed – Wind speed
 cnt – Total bike rentals (target variable)
+
 ⚙️ Technologies Used
 Python
 Pandas & NumPy
 Matplotlib & Seaborn
 Scikit-learn
 Joblib
+
 🔄 Workflow
 1. Data Preprocessing
 Removed irrelevant columns: instant, dteday, casual, registered
@@ -40,6 +43,7 @@ Converted season values into readable labels
 Checked for missing values
 One-hot encoded categorical variables
 Standardized numerical features
+
 2. Exploratory Data Analysis (EDA)
 📊 Correlation heatmap to identify relationships
 📦 Boxplot of rentals across seasons
@@ -56,6 +60,8 @@ RMSE (Root Mean Squared Error)
 R² Score
 Visualization:
 Scatter plot comparing actual vs predicted values
+
+
 4. Clustering Analysis
 
 Applied K-Means Clustering to group similar rental patterns.
@@ -66,6 +72,8 @@ Evaluation:
 Silhouette Score to measure clustering quality
 Visualization:
 PCA used to reduce dimensions for cluster plotting
+
+
 📊 Results
 Linear regression provides a baseline prediction model
 Clustering reveals distinct rental behavior patterns
